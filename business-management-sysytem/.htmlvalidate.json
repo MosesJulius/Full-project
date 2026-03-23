@@ -1,0 +1,11 @@
+{
+  "extends": "html-validate:recommended",
+  "rules": {
+    "no-unknown-attributes": "off",
+    "element-permitted-content": "warn",
+    "attr-case": "warn"
+  },
+  "elements": [
+    "html5"
+  ]
+}

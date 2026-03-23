@@ -1,0 +1,8 @@
+{
+  "extends": "stylelint-config-standard",
+  "rules": {
+    "property-no-vendor-prefix": null,
+    "selector-pseudo-element-no-unknown": null,
+    "property-unknown": null
+  }
+}
